@@ -33,7 +33,7 @@ publishing {
         create<MavenPublication>("mavenJava") {
             groupId = "com.github.AyanTech"
             artifactId = "generator"
-            version = "2.0.5"
+            version = "2.0.9"
 
             from(components["java"])
             pom {
